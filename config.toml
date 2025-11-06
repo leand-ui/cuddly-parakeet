@@ -1,0 +1,10 @@
+[theme]
+base="light"
+
+# Colores principales
+primaryColor="#5891e6ff"          #  (botones inputs)
+backgroundColor="#FFF8E1"       # Fondo general,   
+secondaryBackgroundColor="#66c7ffff" # Sidebar / widgets,  
+textColor="#333333"             # Texto principal (oscuro para leer bien)
+font="sans serif"                # Tipografía limpia y moderna
+
